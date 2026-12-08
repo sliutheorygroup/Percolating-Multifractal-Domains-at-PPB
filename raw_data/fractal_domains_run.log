@@ -1,0 +1,1100 @@
+Domain analysis over 22 temperature folders
+Base directory: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data
+scipy available: False
+================================================================================
+
+>>> Temperature 20 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/20
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  8 (0.0%)
+   Unstable cells:    8 (0.0%)
+   Stable cells:      32752 (100.0%)
+4. Region growing...
+  Trying region growing from 32752 stable cells
+  Found 23 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+  Regions to merge: 23
+  Final number of domains: 4
+   Background cells:  8 (0.0%)
+   Unstable cells:    8 (0.0%)
+   Unassigned cells:  8441 (25.8%)
+   Number of domains: 4
+     Domain 1: 23224 cells (70.9%)
+     Domain 2: 233 cells (0.7%)
+     Domain 3: 566 cells (1.7%)
+     Domain 4: 288 cells (0.9%)
+7. Computing domain features...
+
+     Domain 1 (23224 cells, 70.9%):
+       |P| = 0.450 +/- 0.078
+       mu  = 0.986 +/- 0.010
+       sigma = 0.015 +/- 0.013
+       direction consistency = 0.964
+
+     Domain 2 (233 cells, 0.7%):
+       |P| = 0.435 +/- 0.104
+       mu  = 0.975 +/- 0.020
+       sigma = 0.028 +/- 0.025
+       direction consistency = 0.942
+
+     Domain 3 (566 cells, 1.7%):
+       |P| = 0.438 +/- 0.094
+       mu  = 0.978 +/- 0.019
+       sigma = 0.025 +/- 0.025
+       direction consistency = 0.945
+
+     Domain 4 (288 cells, 0.9%):
+       |P| = 0.424 +/- 0.095
+       mu  = 0.973 +/- 0.029
+       sigma = 0.029 +/- 0.031
+       direction consistency = 0.934
+
+8. Fractal dimension and percolation of the largest domain...
+   Largest domain: 1 with 23224 cells
+   Connected regions inside it: 1
+   Largest connected region: 23224 cells
+   Regions with size >= 30: 1
+   Fractal dimension: 2.9916 (R2 = 0.9966)
+   Percolation of largest connected region: True
+     x=True y=True z=True
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/20
+   elapsed: 70.6 s
+
+>>> Temperature 40 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/40
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  3 (0.0%)
+   Unstable cells:    46 (0.1%)
+   Stable cells:      32719 (99.9%)
+4. Region growing...
+  Trying region growing from 32719 stable cells
+  Found 32 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+  Regions to merge: 32
+  Final number of domains: 4
+   Background cells:  3 (0.0%)
+   Unstable cells:    46 (0.1%)
+   Unassigned cells:  9218 (28.1%)
+   Number of domains: 4
+     Domain 1: 22134 cells (67.5%)
+     Domain 2: 367 cells (1.1%)
+     Domain 3: 544 cells (1.7%)
+     Domain 4: 456 cells (1.4%)
+7. Computing domain features...
+
+     Domain 1 (22134 cells, 67.5%):
+       |P| = 0.448 +/- 0.077
+       mu  = 0.971 +/- 0.018
+       sigma = 0.030 +/- 0.021
+       direction consistency = 0.958
+
+     Domain 2 (367 cells, 1.1%):
+       |P| = 0.438 +/- 0.096
+       mu  = 0.955 +/- 0.030
+       sigma = 0.049 +/- 0.035
+       direction consistency = 0.938
+
+     Domain 3 (544 cells, 1.7%):
+       |P| = 0.435 +/- 0.091
+       mu  = 0.958 +/- 0.028
+       sigma = 0.045 +/- 0.030
+       direction consistency = 0.936
+
+     Domain 4 (456 cells, 1.4%):
+       |P| = 0.425 +/- 0.092
+       mu  = 0.951 +/- 0.039
+       sigma = 0.052 +/- 0.041
+       direction consistency = 0.928
+
+8. Fractal dimension and percolation of the largest domain...
+   Largest domain: 1 with 22134 cells
+   Connected regions inside it: 1
+   Largest connected region: 22134 cells
+   Regions with size >= 30: 1
+   Fractal dimension: 2.9911 (R2 = 0.9966)
+   Percolation of largest connected region: True
+     x=True y=True z=True
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/40
+   elapsed: 49.5 s
+
+>>> Temperature 60 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/60
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    115 (0.4%)
+   Stable cells:      32653 (99.6%)
+4. Region growing...
+  Trying region growing from 32653 stable cells
+  Found 31 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+  Regions to merge: 31
+  Final number of domains: 4
+   Background cells:  0 (0.0%)
+   Unstable cells:    115 (0.4%)
+   Unassigned cells:  10451 (31.9%)
+   Number of domains: 4
+     Domain 1: 20772 cells (63.4%)
+     Domain 2: 375 cells (1.1%)
+     Domain 3: 467 cells (1.4%)
+     Domain 4: 588 cells (1.8%)
+7. Computing domain features...
+
+     Domain 1 (20772 cells, 63.4%):
+       |P| = 0.445 +/- 0.075
+       mu  = 0.955 +/- 0.025
+       sigma = 0.048 +/- 0.028
+       direction consistency = 0.951
+
+     Domain 2 (375 cells, 1.1%):
+       |P| = 0.428 +/- 0.089
+       mu  = 0.932 +/- 0.043
+       sigma = 0.075 +/- 0.048
+       direction consistency = 0.924
+
+     Domain 3 (467 cells, 1.4%):
+       |P| = 0.428 +/- 0.084
+       mu  = 0.934 +/- 0.039
+       sigma = 0.070 +/- 0.042
+       direction consistency = 0.923
+
+     Domain 4 (588 cells, 1.8%):
+       |P| = 0.435 +/- 0.084
+       mu  = 0.936 +/- 0.036
+       sigma = 0.068 +/- 0.038
+       direction consistency = 0.928
+
+8. Fractal dimension and percolation of the largest domain...
+   Largest domain: 1 with 20772 cells
+   Connected regions inside it: 1
+   Largest connected region: 20772 cells
+   Regions with size >= 30: 1
+   Fractal dimension: 2.9887 (R2 = 0.9966)
+   Percolation of largest connected region: True
+     x=True y=True z=True
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/60
+   elapsed: 91.9 s
+
+>>> Temperature 80 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/80
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    267 (0.8%)
+   Stable cells:      32501 (99.2%)
+4. Region growing...
+  Trying region growing from 32501 stable cells
+  Found 40 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+  Regions to merge: 40
+  Final number of domains: 4
+   Background cells:  0 (0.0%)
+   Unstable cells:    267 (0.8%)
+   Unassigned cells:  11895 (36.3%)
+   Number of domains: 4
+     Domain 1: 19540 cells (59.6%)
+     Domain 2: 436 cells (1.3%)
+     Domain 3: 569 cells (1.7%)
+     Domain 4: 61 cells (0.2%)
+7. Computing domain features...
+
+     Domain 1 (19540 cells, 59.6%):
+       |P| = 0.440 +/- 0.073
+       mu  = 0.936 +/- 0.032
+       sigma = 0.069 +/- 0.036
+       direction consistency = 0.931
+
+     Domain 2 (436 cells, 1.3%):
+       |P| = 0.427 +/- 0.079
+       mu  = 0.906 +/- 0.048
+       sigma = 0.098 +/- 0.047
+       direction consistency = 0.908
+
+     Domain 3 (569 cells, 1.7%):
+       |P| = 0.426 +/- 0.080
+       mu  = 0.913 +/- 0.045
+       sigma = 0.091 +/- 0.047
+       direction consistency = 0.921
+
+     Domain 4 (61 cells, 0.2%):
+       |P| = 0.432 +/- 0.080
+       mu  = 0.912 +/- 0.046
+       sigma = 0.096 +/- 0.051
+       direction consistency = 0.916
+
+8. Fractal dimension and percolation of the largest domain...
+   Largest domain: 1 with 19540 cells
+   Connected regions inside it: 1
+   Largest connected region: 19540 cells
+   Regions with size >= 30: 1
+   Fractal dimension: 2.9861 (R2 = 0.9965)
+   Percolation of largest connected region: True
+     x=True y=True z=True
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/80
+   elapsed: 205.8 s
+
+>>> Temperature 100 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/100
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    463 (1.4%)
+   Stable cells:      32305 (98.6%)
+4. Region growing...
+  Trying region growing from 32305 stable cells
+  Found 38 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+  Regions to merge: 38
+  Final number of domains: 5
+   Background cells:  0 (0.0%)
+   Unstable cells:    463 (1.4%)
+   Unassigned cells:  13781 (42.1%)
+   Number of domains: 5
+     Domain 1: 16683 cells (50.9%)
+     Domain 2: 445 cells (1.4%)
+     Domain 3: 855 cells (2.6%)
+     Domain 4: 511 cells (1.6%)
+     Domain 5: 30 cells (0.1%)
+7. Computing domain features...
+
+     Domain 1 (16683 cells, 50.9%):
+       |P| = 0.441 +/- 0.071
+       mu  = 0.920 +/- 0.034
+       sigma = 0.087 +/- 0.039
+       direction consistency = 0.936
+
+     Domain 2 (445 cells, 1.4%):
+       |P| = 0.429 +/- 0.076
+       mu  = 0.889 +/- 0.049
+       sigma = 0.117 +/- 0.049
+       direction consistency = 0.911
+
+     Domain 3 (855 cells, 2.6%):
+       |P| = 0.421 +/- 0.065
+       mu  = 0.889 +/- 0.046
+       sigma = 0.117 +/- 0.046
+       direction consistency = 0.901
+
+     Domain 4 (511 cells, 1.6%):
+       |P| = 0.429 +/- 0.077
+       mu  = 0.894 +/- 0.047
+       sigma = 0.111 +/- 0.048
+       direction consistency = 0.912
+
+     Domain 5 (30 cells, 0.1%):
+       |P| = 0.428 +/- 0.066
+       mu  = 0.892 +/- 0.043
+       sigma = 0.117 +/- 0.047
+       direction consistency = 0.915
+
+8. Fractal dimension and percolation of the largest domain...
+   Largest domain: 1 with 16683 cells
+   Connected regions inside it: 5
+   Largest connected region: 16653 cells
+   Regions with size >= 30: 1
+   Fractal dimension: 2.9726 (R2 = 0.9962)
+   Percolation of largest connected region: True
+     x=True y=True z=True
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/100
+   elapsed: 232.2 s
+
+>>> Temperature 110 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/110
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    623 (1.9%)
+   Stable cells:      32145 (98.1%)
+4. Region growing...
+  Trying region growing from 32145 stable cells
+  Found 36 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+  Regions to merge: 36
+  Final number of domains: 3
+   Background cells:  0 (0.0%)
+   Unstable cells:    623 (1.9%)
+   Unassigned cells:  14735 (45.0%)
+   Number of domains: 3
+     Domain 1: 16482 cells (50.3%)
+     Domain 2: 386 cells (1.2%)
+     Domain 3: 542 cells (1.7%)
+7. Computing domain features...
+
+     Domain 1 (16482 cells, 50.3%):
+       |P| = 0.440 +/- 0.070
+       mu  = 0.909 +/- 0.037
+       sigma = 0.099 +/- 0.042
+       direction consistency = 0.920
+
+     Domain 2 (386 cells, 1.2%):
+       |P| = 0.432 +/- 0.077
+       mu  = 0.882 +/- 0.048
+       sigma = 0.123 +/- 0.047
+       direction consistency = 0.910
+
+     Domain 3 (542 cells, 1.7%):
+       |P| = 0.425 +/- 0.068
+       mu  = 0.884 +/- 0.044
+       sigma = 0.121 +/- 0.045
+       direction consistency = 0.911
+
+8. Fractal dimension and percolation of the largest domain...
+   Largest domain: 1 with 16482 cells
+   Connected regions inside it: 3
+   Largest connected region: 16480 cells
+   Regions with size >= 30: 1
+   Fractal dimension: 2.9746 (R2 = 0.9962)
+   Percolation of largest connected region: True
+     x=True y=True z=True
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/110
+   elapsed: 152.0 s
+
+>>> Temperature 120 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/120
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    878 (2.7%)
+   Stable cells:      31890 (97.3%)
+4. Region growing...
+  Trying region growing from 31890 stable cells
+  Found 34 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+  Regions to merge: 34
+  Final number of domains: 3
+   Background cells:  0 (0.0%)
+   Unstable cells:    878 (2.7%)
+   Unassigned cells:  16121 (49.2%)
+   Number of domains: 3
+     Domain 1: 15472 cells (47.2%)
+     Domain 2: 257 cells (0.8%)
+     Domain 3: 40 cells (0.1%)
+7. Computing domain features...
+
+     Domain 1 (15472 cells, 47.2%):
+       |P| = 0.438 +/- 0.069
+       mu  = 0.897 +/- 0.040
+       sigma = 0.112 +/- 0.044
+       direction consistency = 0.906
+
+     Domain 2 (257 cells, 0.8%):
+       |P| = 0.423 +/- 0.073
+       mu  = 0.868 +/- 0.050
+       sigma = 0.137 +/- 0.049
+       direction consistency = 0.902
+
+     Domain 3 (40 cells, 0.1%):
+       |P| = 0.429 +/- 0.071
+       mu  = 0.869 +/- 0.059
+       sigma = 0.137 +/- 0.055
+       direction consistency = 0.903
+
+8. Fractal dimension and percolation of the largest domain...
+   Largest domain: 1 with 15472 cells
+   Connected regions inside it: 4
+   Largest connected region: 15466 cells
+   Regions with size >= 30: 1
+   Fractal dimension: 2.9680 (R2 = 0.9961)
+   Percolation of largest connected region: True
+     x=True y=True z=True
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/120
+   elapsed: 83.8 s
+
+>>> Temperature 130 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/130
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    1162 (3.5%)
+   Stable cells:      31606 (96.5%)
+4. Region growing...
+  Trying region growing from 31606 stable cells
+  Found 36 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+  Regions to merge: 36
+  Final number of domains: 3
+   Background cells:  0 (0.0%)
+   Unstable cells:    1162 (3.5%)
+   Unassigned cells:  17380 (53.0%)
+   Number of domains: 3
+     Domain 1: 14038 cells (42.8%)
+     Domain 2: 155 cells (0.5%)
+     Domain 3: 33 cells (0.1%)
+7. Computing domain features...
+
+     Domain 1 (14038 cells, 42.8%):
+       |P| = 0.438 +/- 0.069
+       mu  = 0.887 +/- 0.041
+       sigma = 0.124 +/- 0.045
+       direction consistency = 0.903
+
+     Domain 2 (155 cells, 0.5%):
+       |P| = 0.421 +/- 0.061
+       mu  = 0.865 +/- 0.046
+       sigma = 0.140 +/- 0.044
+       direction consistency = 0.904
+
+     Domain 3 (33 cells, 0.1%):
+       |P| = 0.442 +/- 0.077
+       mu  = 0.866 +/- 0.074
+       sigma = 0.140 +/- 0.067
+       direction consistency = 0.904
+
+8. Fractal dimension and percolation of the largest domain...
+   Largest domain: 1 with 14038 cells
+   Connected regions inside it: 8
+   Largest connected region: 14000 cells
+   Regions with size >= 30: 1
+   Fractal dimension: 2.9537 (R2 = 0.9957)
+   Percolation of largest connected region: True
+     x=True y=True z=True
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/130
+   elapsed: 59.6 s
+
+>>> Temperature 140 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/140
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    1671 (5.1%)
+   Stable cells:      31097 (94.9%)
+4. Region growing...
+  Trying region growing from 31097 stable cells
+  Found 47 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+  Regions to merge: 47
+  Final number of domains: 2
+   Background cells:  0 (0.0%)
+   Unstable cells:    1671 (5.1%)
+   Unassigned cells:  18755 (57.2%)
+   Number of domains: 2
+     Domain 1: 12240 cells (37.4%)
+     Domain 2: 102 cells (0.3%)
+7. Computing domain features...
+
+     Domain 1 (12240 cells, 37.4%):
+       |P| = 0.437 +/- 0.069
+       mu  = 0.871 +/- 0.045
+       sigma = 0.140 +/- 0.048
+       direction consistency = 0.878
+
+     Domain 2 (102 cells, 0.3%):
+       |P| = 0.439 +/- 0.080
+       mu  = 0.854 +/- 0.059
+       sigma = 0.154 +/- 0.058
+       direction consistency = 0.895
+
+8. Fractal dimension and percolation of the largest domain...
+   Largest domain: 1 with 12240 cells
+   Connected regions inside it: 12
+   Largest connected region: 12224 cells
+   Regions with size >= 30: 1
+   Fractal dimension: 2.9360 (R2 = 0.9952)
+   Percolation of largest connected region: True
+     x=True y=True z=True
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/140
+   elapsed: 45.4 s
+
+>>> Temperature 150 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/150
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    2120 (6.5%)
+   Stable cells:      30648 (93.5%)
+4. Region growing...
+  Trying region growing from 30648 stable cells
+  Found 45 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+  Regions to merge: 45
+  Final number of domains: 2
+   Background cells:  0 (0.0%)
+   Unstable cells:    2120 (6.5%)
+   Unassigned cells:  20443 (62.4%)
+   Number of domains: 2
+     Domain 1: 10140 cells (30.9%)
+     Domain 2: 65 cells (0.2%)
+7. Computing domain features...
+
+     Domain 1 (10140 cells, 30.9%):
+       |P| = 0.439 +/- 0.070
+       mu  = 0.863 +/- 0.045
+       sigma = 0.148 +/- 0.048
+       direction consistency = 0.874
+
+     Domain 2 (65 cells, 0.2%):
+       |P| = 0.429 +/- 0.066
+       mu  = 0.833 +/- 0.047
+       sigma = 0.173 +/- 0.042
+       direction consistency = 0.888
+
+8. Fractal dimension and percolation of the largest domain...
+   Largest domain: 1 with 10140 cells
+   Connected regions inside it: 13
+   Largest connected region: 10072 cells
+   Regions with size >= 30: 2
+   Fractal dimension: 2.8967 (R2 = 0.9940)
+   Percolation of largest connected region: True
+     x=True y=True z=True
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/150
+   elapsed: 48.7 s
+
+>>> Temperature 160 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/160
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    3335 (10.2%)
+   Stable cells:      29433 (89.8%)
+4. Region growing...
+  Trying region growing from 29433 stable cells
+  Found 69 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+  Regions to merge: 69
+  Final number of domains: 1
+   Background cells:  0 (0.0%)
+   Unstable cells:    3335 (10.2%)
+   Unassigned cells:  24130 (73.6%)
+   Number of domains: 1
+     Domain 1: 5303 cells (16.2%)
+7. Computing domain features...
+
+     Domain 1 (5303 cells, 16.2%):
+       |P| = 0.443 +/- 0.071
+       mu  = 0.843 +/- 0.050
+       sigma = 0.164 +/- 0.049
+       direction consistency = 0.792
+
+8. Fractal dimension and percolation of the largest domain...
+   Largest domain: 1 with 5303 cells
+   Connected regions inside it: 30
+   Largest connected region: 5065 cells
+   Regions with size >= 30: 3
+   Fractal dimension: 2.7352 (R2 = 0.9883)
+   Percolation of largest connected region: True
+     x=True y=True z=True
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/160
+   elapsed: 20.9 s
+
+>>> Temperature 170 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/170
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    4137 (12.6%)
+   Stable cells:      28631 (87.4%)
+4. Region growing...
+  Trying region growing from 28631 stable cells
+  Found 62 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+  Regions to merge: 62
+  Final number of domains: 1
+   Background cells:  0 (0.0%)
+   Unstable cells:    4137 (12.6%)
+   Unassigned cells:  25174 (76.8%)
+   Number of domains: 1
+     Domain 1: 3457 cells (10.5%)
+7. Computing domain features...
+
+     Domain 1 (3457 cells, 10.5%):
+       |P| = 0.446 +/- 0.074
+       mu  = 0.837 +/- 0.052
+       sigma = 0.171 +/- 0.050
+       direction consistency = 0.795
+
+8. Fractal dimension and percolation of the largest domain...
+   Largest domain: 1 with 3457 cells
+   Connected regions inside it: 40
+   Largest connected region: 2612 cells
+   Regions with size >= 30: 11
+   Fractal dimension: 2.5612 (R2 = 0.9815)
+   Percolation of largest connected region: True
+     x=True y=True z=True
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/170
+   elapsed: 9.6 s
+
+>>> Temperature 180 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/180
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    5151 (15.7%)
+   Stable cells:      27617 (84.3%)
+4. Region growing...
+  Trying region growing from 27617 stable cells
+  Found 34 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+  Regions to merge: 34
+  Final number of domains: 1
+   Background cells:  0 (0.0%)
+   Unstable cells:    5151 (15.7%)
+   Unassigned cells:  26226 (80.0%)
+   Number of domains: 1
+     Domain 1: 1391 cells (4.2%)
+7. Computing domain features...
+
+     Domain 1 (1391 cells, 4.2%):
+       |P| = 0.449 +/- 0.075
+       mu  = 0.831 +/- 0.053
+       sigma = 0.175 +/- 0.050
+       direction consistency = 0.751
+
+8. Fractal dimension and percolation of the largest domain...
+   Largest domain: 1 with 1391 cells
+   Connected regions inside it: 39
+   Largest connected region: 287 cells
+   Regions with size >= 30: 18
+   Fractal dimension: 2.1925 (R2 = 0.9659)
+   Percolation of largest connected region: False
+     x=False y=False z=False
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/180
+   elapsed: 109.0 s
+
+>>> Temperature 190 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/190
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    6335 (19.3%)
+   Stable cells:      26433 (80.7%)
+4. Region growing...
+  Trying region growing from 26433 stable cells
+  Found 20 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+  Regions to merge: 20
+  Final number of domains: 3
+   Background cells:  0 (0.0%)
+   Unstable cells:    6335 (19.3%)
+   Unassigned cells:  25770 (78.6%)
+   Number of domains: 3
+     Domain 1: 481 cells (1.5%)
+     Domain 2: 67 cells (0.2%)
+     Domain 3: 115 cells (0.4%)
+7. Computing domain features...
+
+     Domain 1 (481 cells, 1.5%):
+       |P| = 0.456 +/- 0.079
+       mu  = 0.828 +/- 0.055
+       sigma = 0.179 +/- 0.052
+       direction consistency = 0.814
+
+     Domain 2 (67 cells, 0.2%):
+       |P| = 0.447 +/- 0.076
+       mu  = 0.820 +/- 0.055
+       sigma = 0.188 +/- 0.053
+       direction consistency = 0.887
+
+     Domain 3 (115 cells, 0.4%):
+       |P| = 0.472 +/- 0.091
+       mu  = 0.841 +/- 0.057
+       sigma = 0.170 +/- 0.057
+       direction consistency = 0.894
+
+8. Fractal dimension and percolation of the largest domain...
+   Largest domain: 1 with 481 cells
+   Connected regions inside it: 21
+   Largest connected region: 85 cells
+   Regions with size >= 30: 8
+   Fractal dimension: 1.7338 (R2 = 0.9558)
+   Percolation of largest connected region: False
+     x=False y=False z=False
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/190
+   elapsed: 287.7 s
+
+>>> Temperature 200 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/200
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    7884 (24.1%)
+   Stable cells:      24884 (75.9%)
+4. Region growing...
+  Trying region growing from 24884 stable cells
+  Found 1 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+  Regions to merge: 1
+  Final number of domains: 1
+   Background cells:  0 (0.0%)
+   Unstable cells:    7884 (24.1%)
+   Unassigned cells:  24850 (75.8%)
+   Number of domains: 1
+     Domain 1: 34 cells (0.1%)
+7. Computing domain features...
+
+     Domain 1 (34 cells, 0.1%):
+       |P| = 0.463 +/- 0.083
+       mu  = 0.823 +/- 0.056
+       sigma = 0.187 +/- 0.049
+       direction consistency = 0.891
+
+8. Fractal dimension and percolation of the largest domain...
+   Largest domain: 1 with 34 cells
+   Connected regions inside it: 1
+   Largest connected region: 34 cells
+   Regions with size >= 30: 1
+   Fractal dimension: 1.0359 (R2 = 0.7829)
+   Percolation of largest connected region: False
+     x=False y=False z=False
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/200
+   elapsed: 263.5 s
+
+>>> Temperature 210 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/210
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    10150 (31.0%)
+   Stable cells:      22618 (69.0%)
+4. Region growing...
+  Trying region growing from 22618 stable cells
+  Found 0 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+   Background cells:  0 (0.0%)
+   Unstable cells:    10150 (31.0%)
+   Unassigned cells:  22618 (69.0%)
+   Number of domains: 0
+7. Computing domain features...
+
+8. Fractal dimension and percolation of the largest domain...
+   No domains found
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/210
+   elapsed: 122.1 s
+
+>>> Temperature 220 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/220
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    13261 (40.5%)
+   Stable cells:      19507 (59.5%)
+4. Region growing...
+  Trying region growing from 19507 stable cells
+  Found 0 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+   Background cells:  0 (0.0%)
+   Unstable cells:    13261 (40.5%)
+   Unassigned cells:  19507 (59.5%)
+   Number of domains: 0
+7. Computing domain features...
+
+8. Fractal dimension and percolation of the largest domain...
+   No domains found
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/220
+   elapsed: 85.2 s
+
+>>> Temperature 230 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/230
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    24449 (74.6%)
+   Stable cells:      8319 (25.4%)
+4. Region growing...
+  Trying region growing from 8319 stable cells
+  Found 0 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+   Background cells:  0 (0.0%)
+   Unstable cells:    24449 (74.6%)
+   Unassigned cells:  8319 (25.4%)
+   Number of domains: 0
+7. Computing domain features...
+
+8. Fractal dimension and percolation of the largest domain...
+   No domains found
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/230
+   elapsed: 36.0 s
+
+>>> Temperature 240 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/240
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    24911 (76.0%)
+   Stable cells:      7857 (24.0%)
+4. Region growing...
+  Trying region growing from 7857 stable cells
+  Found 0 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+   Background cells:  0 (0.0%)
+   Unstable cells:    24911 (76.0%)
+   Unassigned cells:  7857 (24.0%)
+   Number of domains: 0
+7. Computing domain features...
+
+8. Fractal dimension and percolation of the largest domain...
+   No domains found
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/240
+   elapsed: 22.2 s
+
+>>> Temperature 250 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/250
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    26377 (80.5%)
+   Stable cells:      6391 (19.5%)
+4. Region growing...
+  Trying region growing from 6391 stable cells
+  Found 0 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+   Background cells:  0 (0.0%)
+   Unstable cells:    26377 (80.5%)
+   Unassigned cells:  6391 (19.5%)
+   Number of domains: 0
+7. Computing domain features...
+
+8. Fractal dimension and percolation of the largest domain...
+   No domains found
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/250
+   elapsed: 199.5 s
+
+>>> Temperature 260 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/260
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    27690 (84.5%)
+   Stable cells:      5078 (15.5%)
+4. Region growing...
+  Trying region growing from 5078 stable cells
+  Found 0 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+   Background cells:  0 (0.0%)
+   Unstable cells:    27690 (84.5%)
+   Unassigned cells:  5078 (15.5%)
+   Number of domains: 0
+7. Computing domain features...
+
+8. Fractal dimension and percolation of the largest domain...
+   No domains found
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/260
+   elapsed: 178.1 s
+
+>>> Temperature 300 K
+
+============================================================
+Folder: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/300
+============================================================
+1. Loading data...
+   Polarization data shape: (5001, 32768, 3)
+   mu shape: (32768,), sigma shape: (32768,)
+2. Computing features...
+3. Classifying cells...
+   Background cells:  0 (0.0%)
+   Unstable cells:    29899 (91.2%)
+   Stable cells:      2869 (8.8%)
+4. Region growing...
+  Trying region growing from 2869 stable cells
+  Found 0 regions with size >= 30
+5. Computing region features...
+6. Merging similar regions into domains...
+   Background cells:  0 (0.0%)
+   Unstable cells:    29899 (91.2%)
+   Unassigned cells:  2869 (8.8%)
+   Number of domains: 0
+7. Computing domain features...
+
+8. Fractal dimension and percolation of the largest domain...
+   No domains found
+
+Done: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/300
+   elapsed: 188.4 s
+
+================================================================================
+Temp  | domains | largest | largest% | region | Df    | R2    | perc | x y z | |P|    | mu     | sigma
+------------------------------------------------------------------------------------------------------
+   20 |       4 |   23224 |   70.87% |  23224 | 2.992 | 0.997 |  yes | 1 1 1 |  0.437 |  0.978 |  0.024
+   40 |       4 |   22134 |   67.55% |  22134 | 2.991 | 0.997 |  yes | 1 1 1 |  0.436 |  0.959 |  0.044
+   60 |       4 |   20772 |   63.39% |  20772 | 2.989 | 0.997 |  yes | 1 1 1 |  0.434 |  0.939 |  0.065
+   80 |       4 |   19540 |   59.63% |  19540 | 2.986 | 0.997 |  yes | 1 1 1 |  0.431 |  0.917 |  0.088
+  100 |       5 |   16683 |   50.91% |  16653 | 2.973 | 0.996 |  yes | 1 1 1 |  0.429 |  0.897 |  0.110
+  110 |       3 |   16482 |   50.30% |  16480 | 2.975 | 0.996 |  yes | 1 1 1 |  0.432 |  0.892 |  0.114
+  120 |       3 |   15472 |   47.22% |  15466 | 2.968 | 0.996 |  yes | 1 1 1 |  0.430 |  0.878 |  0.129
+  130 |       3 |   14038 |   42.84% |  14000 | 2.954 | 0.996 |  yes | 1 1 1 |  0.434 |  0.872 |  0.135
+  140 |       2 |   12240 |   37.35% |  12224 | 2.936 | 0.995 |  yes | 1 1 1 |  0.438 |  0.862 |  0.147
+  150 |       2 |   10140 |   30.94% |  10072 | 2.897 | 0.994 |  yes | 1 1 1 |  0.434 |  0.848 |  0.161
+  160 |       1 |    5303 |   16.18% |   5065 | 2.735 | 0.988 |  yes | 1 1 1 |  0.443 |  0.843 |  0.164
+  170 |       1 |    3457 |   10.55% |   2612 | 2.561 | 0.982 |  yes | 1 1 1 |  0.446 |  0.837 |  0.171
+  180 |       1 |    1391 |    4.24% |    287 | 2.192 | 0.966 |   no | 0 0 0 |  0.449 |  0.831 |  0.175
+  190 |       3 |     481 |    1.47% |     85 | 1.734 | 0.956 |   no | 0 0 0 |  0.458 |  0.830 |  0.179
+  200 |       1 |      34 |    0.10% |     34 | 1.036 | 0.783 |   no | 0 0 0 |  0.463 |  0.823 |  0.187
+  210 |       0 |       0 |    0.00% |      0 | 0.000 | 0.000 |   no | 0 0 0 |  0.000 |  0.000 |  0.000
+  220 |       0 |       0 |    0.00% |      0 | 0.000 | 0.000 |   no | 0 0 0 |  0.000 |  0.000 |  0.000
+  230 |       0 |       0 |    0.00% |      0 | 0.000 | 0.000 |   no | 0 0 0 |  0.000 |  0.000 |  0.000
+  240 |       0 |       0 |    0.00% |      0 | 0.000 | 0.000 |   no | 0 0 0 |  0.000 |  0.000 |  0.000
+  250 |       0 |       0 |    0.00% |      0 | 0.000 | 0.000 |   no | 0 0 0 |  0.000 |  0.000 |  0.000
+  260 |       0 |       0 |    0.00% |      0 | 0.000 | 0.000 |   no | 0 0 0 |  0.000 |  0.000 |  0.000
+  300 |       0 |       0 |    0.00% |      0 | 0.000 | 0.000 |   no | 0 0 0 |  0.000 |  0.000 |  0.000
+================================================================================
+
+Summary written to: /org/wlu-liushi/liuyuanjinsheng/14.lead_free_system/paper_plot/raw_data/fractal_domains_summary.txt

@@ -1,0 +1,38 @@
+Domain analysis summary
+================================================================================
+Parameters:
+  Background threshold: |P| < 0.1
+  Stability threshold: mu < 0.5
+  Minimum region size: 30
+  Direction cosine threshold (region): 0.866
+  Direction cosine threshold (merge): 0.866
+  Region consistency threshold: 0.866
+  Minimum domain size: 30
+  Fractal minimum region size: 30
+
+Results:
+--------------------------------------------------------------------------------
+temp: 120
+total_cells: 32768
+background_cells: 0
+background_percent: 0.0
+unstable_cells: 878
+unstable_percent: 2.679443359375
+unclassified_cells: 16121
+unclassified_percent: 49.1973876953125
+num_domains: 3
+largest_domain_id: 1
+largest_domain_size: 15472
+largest_domain_percent: 47.216796875
+largest_region_in_domain_size: 15466
+fractal_dimension: 2.9671311381679604
+fractal_r2: 0.9998773005663452
+is_percolating: True
+percolation_x: True
+percolation_y: True
+percolation_z: True
+avg_polarization_mag: 0.430084486802419
+avg_mu: 0.8779479126454187
+avg_sigma: 0.12886282985475658
+avg_direction_consistency: 0.9036287268002828
+--------------------------------------------------------------------------------

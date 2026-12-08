@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Outputs produced by running the plotting scripts
+plot/**/*.png
+plot/**/*.pdf
+plot/**/slices/
+plot/**/fig4_tmp/
