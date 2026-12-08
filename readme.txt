@@ -216,11 +216,4 @@ multifractal_results.txt and multifractal_summary.png.
   200        1        0.1      0.972   0.799    no
   210-300    0        0        -        -       no
 
-These numbers are copied from fractal_domains_summary.txt, which has the
-full table including the percolation axes and the average |P|, mu and
-sigma. Df is the box-counting dimension with box sizes 2, 4, 8, 16, 32. It
-falls from 2.997 at 20 K to 0.972 at 200 K, with one small non-monotonic
-step between 100 K and 110 K (2.974 to 2.975). Percolation is lost between
-170 K and 180 K.
-
 
