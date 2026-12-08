@@ -1,5 +1,5 @@
 L84_paper_data
-Raw data for "Percolating Multifractal Domains in Polymorphic Phase Boundary"
+Raw data for "Percolating Multifractal Domains at Polymorphic Phase Boundary"
 =============================================================================
 
 Top level:
