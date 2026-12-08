@@ -143,10 +143,6 @@ Each temperature folder contains:
       three columns the average polarization magnitude, stability and its
       standard deviation.
 
-  fractal_domains_run.log
-      Standard output of the full 22-temperature run, kept for provenance.
-      The run finished cleanly and ends with "Summary written to ...".
-
 
 3. plot/
 --------
